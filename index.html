@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Automated Logging System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Automated Logging using Triggers & Views</h2>
+
+<div class="form">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="dept" placeholder="Department">
+    <button onclick="insertRecord()">Insert</button>
+    <button onclick="updateRecord()">Update</button>
+</div>
+
+<h3>Student Records</h3>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+        </tr>
+    </thead>
+    <tbody id="studentTable"></tbody>
+</table>
+
+<h3>Daily Activity Report (VIEW)</h3>
+<table>
+    <thead>
+        <tr>
+            <th>Action</th>
+            <th>Record ID</th>
+            <th>Date</th>
+            <th>Time</th>
+        </tr>
+    </thead>
+    <tbody id="logTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
